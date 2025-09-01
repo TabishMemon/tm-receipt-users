@@ -1,0 +1,14 @@
+{
+  "users": [
+    {
+      "username": "tabish ",
+      "password": "abcd",
+      "expiry": "2025-09-30"
+    },
+    {
+      "username": "hamza",
+      "password": "4321",
+      "expiry": "2025-10-10"
+    }
+  ]
+}
